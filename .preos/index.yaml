@@ -1,0 +1,14 @@
+preos_spec_version: '0.3'
+counters:
+  WU: 0
+  CLM: 0
+  EV: 0
+  DEC: 0
+  DQ: 0
+  ASM: 0
+  LES: 0
+  ART: 0
+  RULE: 0
+work_units: {}
+active_work_unit: null
+last_session: {}
